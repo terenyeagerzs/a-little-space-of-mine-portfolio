@@ -1,6 +1,3 @@
-/* ========================================== */
-/* GOOGLE FONTS & GLOBAL STYLES               */
-/* ========================================== */
 @import url('https://googleapis.com');
 
 * {
@@ -35,9 +32,7 @@ img {
   display: block;
 }
 
-/* ========================================== */
-/* TOP NAVIGATION BAR                         */
-/* ========================================== */
+
 .main-header {
   position: sticky;
   top: 0;
@@ -102,9 +97,7 @@ img {
   display: none;
 }
 
-/* ========================================== */
-/* VIEW 1: HERO BANNER                        */
-/* ========================================== */
+
 .hero-section {
   position: relative;
   text-align: center;
@@ -164,9 +157,6 @@ img {
   box-shadow: 5px 5px 0px #1d4ed8;
 }
 
-/* ========================================== */
-/* ABOUT ME SECTION                           */
-/* ========================================== */
 .about-section {
   display: flex;
   flex-wrap: wrap;
@@ -231,9 +221,7 @@ img {
   margin-bottom: 14px;
 }
 
-/* ========================================== */
-/* INTEREST PREVIEW (3 OVERLAPPING POLAROIDS) */
-/* ========================================== */
+
 .interest-preview-section {
   text-align: center;
   padding: 60px 20px 80px;
@@ -283,9 +271,7 @@ img {
   color: #1e3a8a;
   transform: scale(1.04);
 }
-/* ========================================== */
-/* VIEW 2: TOP 12 K-DRAMAS & K-POP CORNER     */
-/* ========================================== */
+
 .kdrama-section,
 .kpop-intro-section,
 .kpop-corner-section,
@@ -335,7 +321,6 @@ img {
   border-radius: 4px;
 }
 
-/* WANNA RECO ME SOME + SOCIALS BOX SA BABA NG TOP 12 */
 .reco-socials-box {
   margin-top: 45px;
   padding: 24px 20px;
@@ -437,9 +422,6 @@ img {
   color: #1d4ed8;
 }
 
-/* ========================================== */
-/* GROUP & BIAS FOLDERS + MUSIC PLAYER        */
-/* ========================================== */
 .back-link {
   display: inline-block;
   margin-bottom: 25px;
@@ -576,9 +558,6 @@ img {
   color: #1d4ed8;
 }
 
-/* ========================================== */
-/* K-DRAMA MODAL & NOTEBOOK PAPER             */
-/* ========================================== */
 .modal {
   position: fixed;
   inset: 0;
@@ -664,9 +643,6 @@ img {
   font-weight: 700;
 }
 
-/* ========================================== */
-/* COMMENT SECTION & FOOTER                   */
-/* ========================================== */
 .comment-section {
   max-width: 680px;
   margin: 40px auto;
@@ -738,9 +714,6 @@ img {
   color: #1e3a8a;
 }
 
-/* ========================================== */
-/* MOBILE RESPONSIVE & DASHED BLUE MENU       */
-/* ========================================== */
 @media (max-width: 768px) {
   .nav-right-controls {
     display: flex;
